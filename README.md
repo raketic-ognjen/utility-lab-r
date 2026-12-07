@@ -68,7 +68,7 @@ cd utility-lab-r
 # 1. Verify analytical derivatives and certainty-equivalent identities
 source("tests/test_derivations.R")
 
-# 2. Run core modules and regenerate all figures in vignettes/
+# 2. Run core modules and regenerate all figures in vignettes
 source("R/01_utility_functions.R")
 source("R/02_arrow_pratt.R")
 source("R/03_certainty_equiv.R")
