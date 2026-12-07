@@ -76,4 +76,4 @@ source("tests/test_derivations.R")
 * source("vignettes/05_visualizations.R")
 
 Ognjen Raketić
-M.Sc. in Computational Finance | Quantitative Risk & Stochastic Control Researcher
+- M.Sc. in Computational Finance | Quantitative Risk & Stochastic Control Researcher
