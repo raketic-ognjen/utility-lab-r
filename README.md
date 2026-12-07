@@ -35,7 +35,7 @@ utility-lab-r/
    - Computation of Absolute Risk Aversion $A(W) = -u''(W)/u'(W)$ and Relative Risk Aversion $R(W) = -W u''(W)/u'(W)$ across wealth regimes, characterizing Decreasing, Constant, and Increasing Absolute Risk Aversion (DARA, CARA, IARA).
 
 3. **Certainty Equivalents & Risk Premiums (`R/03_certainty_equiv.R`)**
-   - Exact nonlinear inversion $CE = u^{-1}(\mathbb{E}[u(W)])$ and exact risk premium $\pi = \mathbb{E}[W] - CE$ compared against the local second-order Arrow–Pratt approximation $\pi_{\text{Pratt}} \approx \frac{1}{2} A(\mathbb{E}[W]) \operatorname{Var}(W)$.
+   - Exact nonlinear inversion $CE = u^{-1}(\mathbb{E}[u(W)])$ and exact risk premium $\pi = \mathbb{E}[W] - CE$ compared against the local second-order Arrow–Pratt approximation $\pi_{\text{Pratt}} \approx \frac{1}{2} A(\mathbb{E}[W]) \mathrm{Var}(W)$.
 
 4. **Wealth Scaling & Non-Gaussian Crash Regimes (`R/04_wealth_experiment.R`)**
    - Numerical experiments quantifying how local variance-based risk approximations break down under high volatility and negative jump/crash skewness—a critical failure mode in fixed-income credit contagion and actuarial ruin modeling.
@@ -61,9 +61,10 @@ Running `vignettes/05_visualizations.R` reproduces the four core empirical/numer
 Clone the repository and run the analytical verification tests and figure generation pipeline in R ($\ge 4.1$):
 
 ```bash
-git clone [https://github.com/ognjen-raketic/utility-lab-r.git](https://github.com/ognjen-raketic/utility-lab-r.git)
+git clone [https://github.com/raketic-ognjen/utility-lab-r.git](https://github.com/raketic-ognjen/utility-lab-r.git)
 cd utility-lab-r
 ```
+
 # 1. Verify analytical derivatives and certainty-equivalent identities
 source("tests/test_derivations.R")
 
@@ -73,3 +74,6 @@ source("R/02_arrow_pratt.R")
 source("R/03_certainty_equiv.R")
 source("R/04_wealth_experiment.R")
 source("vignettes/05_visualizations.R")
+
+Ognjen Raketić
+M.Sc. in Computational Finance | Quantitative Risk & Stochastic Control Researcher
