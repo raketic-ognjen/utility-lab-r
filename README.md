@@ -69,11 +69,11 @@ cd utility-lab-r
 source("tests/test_derivations.R")
 
 # 2. Run core modules and regenerate all figures in vignettes
-source("R/01_utility_functions.R")
-source("R/02_arrow_pratt.R")
-source("R/03_certainty_equiv.R")
-source("R/04_wealth_experiment.R")
-source("vignettes/05_visualizations.R")
+* source("R/01_utility_functions.R")
+* source("R/02_arrow_pratt.R")
+* source("R/03_certainty_equiv.R")
+* source("R/04_wealth_experiment.R")
+* source("vignettes/05_visualizations.R")
 
 Ognjen Raketić
 M.Sc. in Computational Finance | Quantitative Risk & Stochastic Control Researcher
