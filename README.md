@@ -73,16 +73,6 @@ Methodological Scope
  * High-Yield Skew & 60/40 Funding (R/18_high_yield_skew_crisis.R): Two-regime monthly simulation (Normal vs. Crisis) evaluating negative skewness, excess kurtosis, Cornish–Fisher 99% VaR / CVaR, and funding HY from bonds vs. equities.
  * Emerging Market Debt (R/19_em_bonds_fx_sovereign.R): Local-currency (unhedged vs. FX-hedged with CIP negative carry) vs. USD hard-currency sovereign bonds and asymmetric spread sensitivities to VIX, domestic inflation, and GDP slowdowns.
 
-Diagnostic Gallery
-Foundational Utility	Tail Risk & Robust Allocation
-	
-	
-	
-	
-Rates & Yield Curves	Credit Risk & Market Frictions
-	
-	
-	
 	
 Quick Start & Reproducibility
 
