@@ -58,7 +58,7 @@ Methodological Scope
 1. Foundational Utility & Risk Aversion (01–04, 05)
  * Utility Specifications & Derivatives (R/01_utility_functions.R): Parameterized CRRA (power & logarithmic), CARA (exponential), HARA, and quadratic utility functions alongside exact marginal derivatives $u'(W)$ and $u''(W)$.
  * Arrow–Pratt Measures (R/02_arrow_pratt.R): Absolute Risk Aversion $A(W) = -u''(W)/u'(W)$ and Relative Risk Aversion $R(W) = -W u''(W)/u'(W)$ across wealth regimes (DARA, CARA, IARA).
- * Certainty Equivalents (R/03_certainty_equiv.R): Exact nonlinear inversion $CE = u^{-1}(\mathbb{E}[u(W)])$ and exact risk premium $\pi = \mathbb{E}[W] - CE$ benchmarked against the local Arrow–Pratt approximation $\pi_{\text{Pratt}} \approx \frac{1}{2} A(\mathbb{E}[W]) \operatorname{Var}(W)$.
+ * Certainty Equivalents (R/03_certainty_equiv.R): Exact nonlinear inversion $CE = u^{-1}(\mathbb{E}[u(W)])$ and exact risk premium $\pi = \mathbb{E}[W] - CE$ benchmarked against the local Arrow–Pratt approximation $\pi_{\text{Pratt}} \approx \frac{1}{2} A(\mathbb{E}[W]) \mathrm{Var}(W)$.
  * Wealth Scaling & Crash Regimes (R/04_wealth_experiment.R): Quantifies how variance-based risk approximations break down under high volatility and negative jump skewness.
 2. Robust Portfolios, Tail Risk & Jump Diffusion (06–11)
  * Ambiguity-Averse Allocation (R/06_robust_markowitz.R, vignettes/07_credal_sets.R): Robust Markowitz frontiers and credal-set breach diagnostics for CPPI strategies under parameter uncertainty.
